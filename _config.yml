@@ -1,12 +1,21 @@
 title: Parth Talwar
 name: Parth Talwar
 description: "Accounting and Finance student at HKU"
-url: https://talwarparth14-source.github.io
+url: "https://talwarparth14-source.github.io"
 baseurl: ""
-repository: talwarparth14-source/talwarparth14-source
+repository: "talwarparth14-source/talwarparth14-source.github.io"
+
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-paginate
+
+include:
+  - _pages
 
 author:
-  name: Parth Talwar
+  name: "Parth Talwar"
   avatar: "/assets/images/bio-photo.jpg"
   bio: "BBA (Accounting & Finance) at HKU. Interested in private equity, investment banking, and private credit."
   location: "Hong Kong"
@@ -15,18 +24,19 @@ author:
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/parth-talwar-39a546254/"
     - label: "Email"
-      icon: "fas fa-fw fa-envelope-square"
+      icon: "fas fa-fw fa-envelope"
       url: "mailto:talwar.parth14@gmail.com"
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
 
 footer:
   links:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/parth-talwar-39a546254/"
-
-include:
-  - _pages
-
-plugins:
-  - jekyll-include-cache
-  - jekyll-paginate
