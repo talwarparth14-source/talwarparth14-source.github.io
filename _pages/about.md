@@ -12,10 +12,15 @@ Hi, I’m Parth Talwar, a final-year undergraduate at the University of Hong Kon
 - **Private Equity Intern** — PSP Investments  
 - **Summer Analyst** — Jefferies  
 - **Private Credit Intern** — Zerobridge Partners  
+- **Finance Intern** — Odyssey  
 
-### Final Project
+### Projects
 
-[Internal Control Weaknesses, Restatements, and Analyst Forecasts](https://talwarparth14-source.github.io/ACCT3112-Project/)
+**Internal Control Weaknesses, Restatements, and Analyst Forecasts**  
+
+This project examines how material weaknesses in internal control and financial restatements relate to earnings management, analyst forecast accuracy, and stock market reactions to earnings surprises.
+
+[View Project](https://talwarparth14-source.github.io/ACCT3112-Project/)
 
 ### Contact
 
