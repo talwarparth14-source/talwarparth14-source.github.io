@@ -1,15 +1,17 @@
 ---
-permalink: /
+permalink: /about/
 title: "About"
+layout: single
+author_profile: true
 ---
 
-Hi, I’m Parth Talwar, a final-year undergraduate student at the University of Hong Kong pursuing a BBA in Accounting and Finance. I am interested in private equity, investment banking, and private credit.
+Hi, I’m Parth Talwar, a final-year undergraduate at the University of Hong Kong pursuing a BBA in Accounting and Finance. I’m interested in private equity, investment banking, and private credit.
 
 ### Experience
 
-- **Private Equity Intern** – PSP Investments  
-- **Summer Analyst** – Jefferies  
-- **Private Credit Intern** – Zerobridge Partners  
+- **Private Equity Intern** — PSP Investments  
+- **Summer Analyst** — Jefferies  
+- **Private Credit Intern** — Zerobridge Partners  
 
 ### Final Project
 
@@ -17,5 +19,5 @@ Hi, I’m Parth Talwar, a final-year undergraduate student at the University of 
 
 ### Contact
 
-- [LinkedIn](https://www.linkedin.com/in/parth-talwar-39a546254/)
-- Email: talwar.parth14@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/parth-talwar-39a546254/)  
+- [Email](mailto:talwar.parth14@gmail.com)
