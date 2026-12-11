@@ -5,7 +5,7 @@ excerpt: "BBA Accounting & Finance | HKU"
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
-  overlay_image: /assets/images/bio-photo.jpg
+  overlay_image: /assets/images/Photo.jpg
 ---
 
 ## About
