@@ -1,21 +1,29 @@
 ---
-layout: single
-title: "About"
+layout: splash
+title: "Parth Talwar"
+excerpt: "BBA Accounting & Finance | HKU"
+header:
+  overlay_color: "#000"
+  overlay_filter: "0.5"
+  overlay_image: /assets/images/bio-photo.jpg
 ---
 
-Hi, I’m Parth Talwar, a final-year undergraduate student at the University of Hong Kong pursuing a BBA in Accounting and Finance. I am interested in private equity, investment banking, and private credit.
+## About
 
-### Experience
+Final-year undergraduate at the University of Hong Kong pursuing a BBA in Accounting and Finance. Interested in private equity, investment banking, and private credit.
 
-- **Private Equity Intern** – PSP Investments  
-- **Summer Analyst** – Jefferies  
-- **Private Credit Intern** – Zerobridge Partners  
+## Experience
 
-### Final Project
+- **Private Equity Intern** — PSP Investments  
+- **Summer Analyst** — Jefferies  
+- **Private Credit Intern** — Zerobridge Partners  
 
-[Internal Control Weaknesses, Restatements, and Analyst Forecasts](https://talwarparth14-source.github.io/ACCT3112-Project/)
+## Final Project
 
-### Contact
+**Internal Control Weaknesses, Restatements, and Analyst Forecasts**  
 
-- [LinkedIn](https://www.linkedin.com/in/parth-talwar-39a546254/)
-- Email: talwar.parth14@gmail.com
+[View Project](https://talwarparth14-source.github.io/ACCT3112-Project/)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/parth-talwar-39a546254/) · talwar.parth14@gmail.com
