@@ -20,8 +20,8 @@ Hi, I’m Parth Talwar, a final-year undergraduate at the University of Hong Kon
 
 This project examines how material weaknesses in internal control and financial restatements relate to earnings management, analyst forecast accuracy, and stock market reactions to earnings surprises.
 
-[View Project](https://talwarparth14-source.github.io/ACCT3112-Project/)
-[GitHub Repository](https://github.com/talwarparth14-source/ACCT3112-Project)
+- [View Project](https://talwarparth14-source.github.io/ACCT3112-Project/)  
+- [GitHub Repository](https://github.com/talwarparth14-source/ACCT3112-Project)
 
 ### Contact
 
