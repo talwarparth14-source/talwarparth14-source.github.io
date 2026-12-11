@@ -1,8 +1,21 @@
 ---
-permalink: /about/
+permalink: /
 title: "About"
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+Hi, I’m Parth Talwar, a final-year undergraduate student at the University of Hong Kong pursuing a BBA in Accounting and Finance. I am interested in private equity, investment banking, and private credit.
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+### Experience
+
+- **Private Equity Intern** – PSP Investments  
+- **Summer Analyst** – Jefferies  
+- **Private Credit Intern** – Zerobridge Partners  
+
+### Final Project
+
+[Internal Control Weaknesses, Restatements, and Analyst Forecasts](https://talwarparth14-source.github.io/ACCT3112-Project/)
+
+### Contact
+
+- [LinkedIn](https://www.linkedin.com/in/parth-talwar-39a546254/)
+- Email: talwar.parth14@gmail.com
